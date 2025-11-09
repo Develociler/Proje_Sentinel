@@ -1,0 +1,5 @@
+# API Anahtarlarını ve Şifreleri Görmezden Gel
+config.json
+
+# Python'un önbellek dosyalarını Görmezden Gel
+__pycache__/
