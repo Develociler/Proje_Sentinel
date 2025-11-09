@@ -3,3 +3,9 @@ config.json
 
 # Python'un önbellek dosyalarını Görmezden Gel
 __pycache__/
+
+# Ajan'ın (AI) hafızasını (deneyimlerini) Görmezden Gel
+hafiza.txt
+
+# Ajan'ın (AI) icat ettiği 'geçici' test dosyalarını Görmezden Gel
+gecici_*.py
